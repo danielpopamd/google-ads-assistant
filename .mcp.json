@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "google-ads-assistant": {
+      "type": "http",
+      "url": "https://api.adplug.app/mcp/google-ads",
+      "auth": "oauth"
+    }
+  }
+}

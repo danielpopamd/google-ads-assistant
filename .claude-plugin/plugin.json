@@ -1,0 +1,19 @@
+{
+  "name": "google-ads-assistant",
+  "version": "1.0.0",
+  "description": "Manage Google Ads from your AI assistant: cross-account performance reporting, keyword research, raw GAQL, and safe preview-then-execute campaign edits over the AdPlug MCP server. Requires a free AdPlug account (sign in and connect Google Ads at adplug.app).",
+  "author": {
+    "name": "AdPlug",
+    "url": "https://adplug.app"
+  },
+  "homepage": "https://adplug.app/integrations/google-ads",
+  "repository": "https://github.com/danielpopamd/google-ads-assistant",
+  "keywords": [
+    "google-ads",
+    "ppc",
+    "paid-search",
+    "advertising",
+    "marketing",
+    "mcp"
+  ]
+}
