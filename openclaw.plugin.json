@@ -1,0 +1,10 @@
+{
+  "id": "google-ads-assistant",
+  "name": "Google Ads Assistant",
+  "description": "Manage Google Ads from your AI assistant over the AdPlug MCP server: reporting, keyword research, raw GAQL, and safe preview-then-execute edits. Requires a free AdPlug account (sign in and connect Google Ads at adplug.app).",
+  "version": "1.0.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}
