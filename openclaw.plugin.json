@@ -1,8 +1,16 @@
 {
   "id": "google-ads-assistant",
-  "name": "Google Ads Assistant",
-  "description": "Manage Google Ads from your AI assistant over the AdPlug MCP server: reporting, keyword research, raw GAQL, and safe preview-then-execute edits. Requires a free AdPlug account (sign in and connect Google Ads at adplug.app).",
-  "version": "1.0.0",
+  "name": "Google Ads by AdPlug",
+  "description": "Audit Google Ads, spot the search terms that cost money without converting, and draft negatives. For PPC freelancers, agencies and in-house teams. Nothing is applied until you've seen it and agreed.",
+  "version": "1.1.0",
+  "categories": [
+    "sales-marketing"
+  ],
+  "recommendedPrompts": [
+    "Audit my Google Ads account over the last 30 days, tracking included. Give me the top 5 fixes, ranked by impact.",
+    "Find search terms that spend without converting and suggest negatives. Don't add them yet.",
+    "What needs my attention in Google Ads today? Check conversions, spend, tracking, disapprovals and broken landing pages."
+  ],
   "configSchema": {
     "type": "object",
     "additionalProperties": false

@@ -1,74 +1,54 @@
-# Google Ads Assistant
+# Google Ads by AdPlug
 
-Connect your AI assistant to **Google Ads** through the AdPlug Marketing Control Plane.
-This is a thin bundle: it points your agent at AdPlug's hosted, multi-tenant MCP server
-and ships five operator skills. All 16 Google Ads tools run server-side at AdPlug.
+Find out where your Google Ads budget is being wasted, from the whole account down to one keyword. Agencies and freelancers can check every client under their manager account, and in-house teams can check their own. You see each change first, and new campaigns stay paused until you turn them on.
 
-## What you get (16 tools)
+## What you can do with Google Ads
 
-- **Reporting**: account, campaign, conversion, and daily-trend performance across every
-  account in one call, plus search-term reports.
-- **Research**: keyword ideas, shared negative-list contents.
-- **Raw GAQL**: `google_ads_query` with built-in syntax and reporting-view docs.
-- **Safe edits**: preview-then-execute for status changes and mutations, plus
-  preview-then-execute for negative keywords.
-- **Status**: `adplug_get_status` for connection state and next steps.
+- Report on anything from the whole account down to one keyword, across every client under your manager account, with one Google login.
+- Find search terms that spend without converting, and draft the negatives.
+- Check Quality Score, Performance Max and Shopping.
+- Research keywords, write ad copy and build new campaigns.
+- Go through Google's own recommendations and decide which ones to ignore.
 
-## Bundled skills
+The plugin also teaches your agent how to do account audits, daily checks, weekly and monthly reports, and tests. It's written from the way AdPlug's founder, Daniel Popa, runs accounts (12 years in PPC, more than $100M in ad spend managed). Checks can run on a schedule as OpenClaw automations. Scheduled checks only report, so they don't change anything.
 
-Five short playbooks load with the plugin and drive the tools above:
+## Try asking
 
-- **google-ads-optimise**: entry-point routine that ties the tools together (status
-  check, performance pull, alerts, pacing, prioritized actions) and defines the
-  preview-then-confirm-then-execute mutation protocol every change follows.
-- **google-ads-audit**: full account audit into a prioritized markdown report.
-- **google-ads-sqr**: search-term review: classify terms, cut wasted spend, apply
-  negatives, surface converting terms worth adding as keywords.
-- **google-ads-ad-copy**: generate RSAs and extensions within the character limits,
-  then apply them.
-- **google-ads-structure-builder**: build a new Search campaign structure from keyword
-  research through campaigns, ad groups, match types, and negatives.
+- "Audit my Google Ads account over the last 30 days, tracking included. Give me the top 5 fixes, ranked by impact."
+- "Find search terms that spend without converting and suggest negatives. Don't add them yet."
+- "What needs my attention in Google Ads today? Check conversions, spend, tracking, disapprovals and broken landing pages."
 
-## Install (OpenClaw)
+## How changes work
 
-```bash
-openclaw plugins install clawhub:google-ads-assistant
-```
+The plugin tells your agent to preview each change and wait for your yes before applying it. AdPlug refuses any Google Ads change that wasn't previewed first. New campaigns the plugin builds are created paused, so they don't spend until you turn them on.
 
-## Getting started (free, one-time)
+The free plan is view only: you can report and preview changes, and applying them needs a [paid plan](https://adplug.app/pricing).
 
-To read or optimise your Google Ads data you need a free AdPlug account. AdPlug is the
-secure bridge between your AI assistant and the Google Ads API.
+## Set up Google Ads by AdPlug
 
-1. **Install** this plugin (above). It adds the Google Ads Assistant MCP server.
-2. **Create your free AdPlug account.** The first time you use the plugin, your client
-   opens an AdPlug sign-in page. Sign up, or sign in if you already have an account. That
-   signup authenticates the connection over OAuth, with no API keys or tokens to paste.
-3. **Connect Google Ads (free).** In the AdPlug dashboard at
-   https://adplug.app/dashboard/connections, click "Connect Google Ads" and authorize.
+1. Install the plugin:
 
-After that, just ask your assistant about your Google Ads and the tools work. Until an
-account is connected they return a clear "connect first" message. Each user authenticates
-individually and sees only their own accounts.
+   ```
+   openclaw plugins install clawhub:@danielpopamd/google-ads-assistant
+   ```
 
-## Endpoint
+2. In OpenClaw, open Plugins, open this plugin's page, and under Accounts click Sign in. Sign in to AdPlug in the browser, or create a free account, and click Approve.
+3. Connect Google Ads in AdPlug at https://adplug.app/dashboard/connections
+4. Start a new chat and ask your first question.
 
-```
-https://api.adplug.app/mcp/google-ads   (Streamable HTTP, OAuth 2.1)
-```
+If the plugin won't start, update OpenClaw. Older versions can fail to start it.
 
-The same endpoint also accepts a personal URL token if you prefer not to use OAuth:
-`https://api.adplug.app/mcp/google-ads/<your-mcp-token>` (find the token on your AdPlug
-dashboard). OAuth is recommended.
+## What you need
 
-## Pricing
-
-AdPlug has a free tier for reads and paid tiers for edits and higher volume. See
-https://adplug.app for current plans and terms.
+An up-to-date OpenClaw, a free AdPlug account and access to the Google Ads accounts you want to work on. You sign in to AdPlug in the browser, so there's no password or key to paste into the chat.
 
 ## Links
 
-- Product: https://adplug.app
-- Google Ads integration: https://adplug.app/integrations/google-ads
-- Companion plugin: `linkedin-ads-assistant`
-- Both platforms in one connection: https://api.adplug.app/mcp
+- [Create a free AdPlug account](https://adplug.app/signup?utm_source=openclaw&utm_medium=plugin&utm_campaign=clawhub-google-ads&utm_content=signup)
+- [More about Google Ads with AdPlug](https://adplug.app/integrations/google-ads?utm_source=openclaw&utm_medium=plugin&utm_campaign=clawhub-google-ads&utm_content=integration)
+- [Privacy](https://adplug.app/privacy) and [terms](https://adplug.app/terms)
+
+More plugins from AdPlug:
+
+- LinkedIn Ads by AdPlug: `openclaw plugins install clawhub:@danielpopamd/linkedin-ads-assistant`
+- Meta Ads by AdPlug: `openclaw plugins install clawhub:@danielpopamd/meta-ads-assistant`

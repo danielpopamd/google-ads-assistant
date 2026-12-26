@@ -1,0 +1,37 @@
+{
+  "name": "google-ads-assistant",
+  "version": "1.1.0",
+  "description": "Audit Google Ads, spot the search terms that cost money without converting, and draft negatives. For PPC freelancers, agencies and in-house teams. Nothing is applied until you've seen it and agreed.",
+  "author": {
+    "name": "AdPlug",
+    "url": "https://adplug.app"
+  },
+  "homepage": "https://adplug.app/integrations/google-ads",
+  "license": "MIT",
+  "keywords": [
+    "adplug",
+    "google-ads",
+    "ppc",
+    "paid-search",
+    "advertising"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Google Ads by AdPlug",
+    "shortDescription": "Audit Google Ads, spot the search terms that cost money without converting, and draft negatives. For PPC freelancers, agencies and in-house teams. Nothing is applied until you've seen it and agreed.",
+    "longDescription": "Get an audit, a daily check or a monthly report for Google Ads by asking for it. You can also research keywords, write ad copy, build campaigns, check Performance Max and Shopping, and go through Google's own recommendations to decide which to ignore. Scheduled checks only report, and you approve every change.",
+    "developerName": "AdPlug",
+    "category": "Marketing",
+    "websiteURL": "https://adplug.app/integrations/google-ads",
+    "privacyPolicyURL": "https://adplug.app/privacy",
+    "termsOfServiceURL": "https://adplug.app/terms",
+    "defaultPrompt": [
+      "Audit my Google Ads account over the last 30 days, tracking included. Give me the top 5 fixes, ranked by impact.",
+      "Find search terms that spend without converting and suggest negatives. Don't add them yet.",
+      "What needs my attention in Google Ads today? Check conversions, spend, tracking, disapprovals and broken landing pages."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  }
+}
